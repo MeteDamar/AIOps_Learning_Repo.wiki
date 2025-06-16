@@ -1,4 +1,4 @@
-###The important points:
+### The important points:
 - Recite all you resources so you can read them again.
 - Gap between research and writing.
 - Use multiple resources.
